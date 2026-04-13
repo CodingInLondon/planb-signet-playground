@@ -24,9 +24,9 @@ A custom Bitcoin signet — a controlled test network where blocks are signed ra
 
 The project has two layers:
 
-**Infrastructure** — the network itself, running Bitcoin Core (bitcoind) on a dedicated server, with Lightning nodes (LND) on top, and optionally ARK, RGB, Cashu, and other Bitcoin-layer protocols for those who want to go further.
+**Infrastructure** — the network itself, running Bitcoin Core (bitcoind) on a dedicated VPS server, with Lightning nodes (LND) on top, and optionally ARK, RGB, Cashu, and other layer-2 protocols.
 
-**Toolbox** — a collection of small tools and resources that make the network accessible: a faucet to receive test coins, onboarding tutorials, simple documentation, a block explorer, and potentially a dedicated testing wallet interface.
+**Toolbox** — a collection of small tools and resources that make the network accessible: a faucet to receive test coins, onboarding tutorials, simple documentation.
 
 ---
 
@@ -41,7 +41,7 @@ The project has two layers:
 
 ## Who it is for
 
-**Complete beginners** — people who have heard about Bitcoin and want to send their first transaction, understand what a wallet does, or see a block confirmed, without any financial risk.
+**Complete beginners** — people who have heard about Bitcoin and want to send their first transaction, understand what a wallet does, or see a block confirmed, without the overhead of having to create the infrastructure.
 
 **Developers and tinkerers** — people who want to test applications, explore protocols like Lightning or ARK, or understand how Bitcoin infrastructure actually works at a low level.
 
